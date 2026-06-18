@@ -1,0 +1,10 @@
+# Compiled binaries
+/router
+/end_device
+/switch
+/hub
+*.o
+
+# Runtime inter-process mailboxes
+/tmp/
+/ExhibitA/
